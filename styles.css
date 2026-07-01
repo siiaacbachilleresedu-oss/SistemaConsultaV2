@@ -1,0 +1,342 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+}
+
+body{
+
+background:#eceff3;
+
+}
+
+.contenedor{
+
+max-width:900px;
+
+margin:40px auto;
+
+}
+
+header{
+
+background:#6f2232;
+
+padding:35px;
+
+border-radius:10px 10px 0 0;
+
+text-align:center;
+
+color:white;
+
+box-shadow:0 5px 15px rgba(0,0,0,.2);
+
+}
+
+.logo{
+
+height:95px;
+
+background:white;
+
+padding:8px;
+
+border-radius:8px;
+
+margin-bottom:20px;
+
+}
+
+header h1{
+
+font-size:40px;
+
+margin-bottom:10px;
+
+}
+
+header p{
+
+font-size:18px;
+
+opacity:.9;
+
+}
+
+.panelBusqueda{
+
+background:white;
+
+padding:40px;
+
+box-shadow:0 10px 30px rgba(0,0,0,.15);
+
+border-radius:0 0 10px 10px;
+
+}
+
+.panelBusqueda h2{
+
+margin-bottom:30px;
+
+color:#6f2232;
+
+}
+
+label{
+
+display:block;
+
+margin-top:20px;
+
+margin-bottom:8px;
+
+font-weight:bold;
+
+}
+
+select,
+input{
+
+width:100%;
+
+padding:15px;
+
+border:1px solid #cfcfcf;
+
+border-radius:8px;
+
+font-size:17px;
+
+}
+
+.captcha{
+
+display:flex;
+
+margin-top:10px;
+
+gap:10px;
+
+}
+
+#codigo{
+
+background:#1b7c6b;
+
+color:white;
+
+font-size:28px;
+
+font-weight:bold;
+
+padding:15px 35px;
+
+border-radius:8px;
+
+letter-spacing:5px;
+
+}
+
+#recargar{
+
+width:60px;
+
+background:#6f2232;
+
+color:white;
+
+border:none;
+
+border-radius:8px;
+
+font-size:25px;
+
+cursor:pointer;
+
+}
+
+.botones{
+
+display:flex;
+
+gap:20px;
+
+margin-top:35px;
+
+}
+
+.botones button{
+
+flex:1;
+
+padding:18px;
+
+border:none;
+
+border-radius:8px;
+
+font-size:18px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+#buscar{
+
+background:#1b7c6b;
+
+color:white;
+
+}
+
+#buscar:hover{
+
+background:#166456;
+
+}
+
+#limpiar{
+
+background:#6f2232;
+
+color:white;
+
+}
+
+#limpiar:hover{
+
+background:#5b1c29;
+
+}
+/* ================= CERTIFICADO ================= */
+
+.certificado{
+    width:900px;
+    margin:40px auto;
+    background:#fff;
+    box-shadow:0 0 20px rgba(0,0,0,.15);
+    border-radius:6px;
+    overflow:hidden;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+.cabecera{
+    background:#ffffff;
+    text-align:center;
+    padding:25px;
+}
+
+.logoGrande{
+    width:230px;
+    margin-bottom:15px;
+}
+
+.cabecera h1{
+    font-size:22px;
+    color:#00695c;
+    margin:0;
+}
+
+.barraVerde{
+    background:#0b8d84;
+    color:white;
+    text-align:center;
+    padding:8px;
+    font-weight:bold;
+    font-size:18px;
+}
+
+.barraGris{
+    background:#8b8b8b;
+    color:white;
+    text-align:center;
+    padding:8px;
+    font-weight:bold;
+}
+
+.tablaCertificado{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.tablaCertificado td{
+    border:1px solid #d8d8d8;
+    padding:10px;
+}
+
+.titulo{
+    width:280px;
+    font-weight:bold;
+    color:#0b8d84;
+    background:#f8f8f8;
+}
+
+.pie{
+    text-align:center;
+    padding:25px;
+    color:#666;
+    font-size:14px;
+}
+/*================= ENCABEZADO CERTIFICADO =================*/
+
+.barraSuperior{
+    background:#6e1d2d;
+    height:55px;
+    width:100%;
+}
+
+.logos{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 25px;
+    background:white;
+}
+
+.ladoDerecho{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.logoGob{
+    width:180px;
+}
+
+.logoEdu{
+    width:170px;
+}
+
+.logoColegio{
+    width:120px;
+}
+
+.logoSiiaa{
+    width:110px;
+}
+
+.fechaHora{
+    display:flex;
+    justify-content:space-between;
+    padding:10px 25px;
+    font-size:15px;
+    font-weight:bold;
+    background:#f3f3f3;
+    border-top:1px solid #ddd;
+    border-bottom:1px solid #ddd;
+}
+
+.tituloPrincipal{
+    margin:0;
+    background:#00897b;
+    color:white;
+    text-align:center;
+    padding:10px;
+    font-size:18px;
+    font-weight:bold;
+}

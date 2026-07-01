@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sistema de Consulta de Certificados</title>
+
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<header>
+
+<img src="logo.png" class="logo">
+
+<h1>Sistema de Consulta de Certificados</h1>
+
+<p>
+Consulta y verificación de certificados electrónicos
+</p>
+
+</header>
+
+<div class="panelBusqueda">
+
+<h2>Consulta de Certificado</h2>
+
+<label>Tipo de búsqueda</label>
+
+<select id="tipoBusqueda">
+
+<option>Matrícula</option>
+
+<option disabled>CURP</option>
+
+<option disabled>Nombre</option>
+
+<option disabled>Folio</option>
+
+</select>
+
+<label>Matrícula</label>
+
+<input
+type="text"
+id="matricula"
+placeholder="">
+
+<label>Código de verificación</label>
+
+<div class="captcha">
+
+<span id="codigo">
+
+A7X92
+
+</span>
+
+<button id="recargar">
+
+↻
+
+</button>
+
+</div>
+
+<input
+type="text"
+id="captcha"
+placeholder="Escriba el código mostrado">
+
+<div class="botones">
+
+<button id="buscar">
+
+BUSCAR
+
+</button>
+
+<button id="limpiar">
+
+LIMPIAR
+
+</button>
+
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,321 @@
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+
+    background:#ececec;
+
+    margin:0;
+
+    padding:5px;
+
+}
+
+/* ===========================
+   CONTENEDOR
+=========================== */
+
+.certificado{
+
+    width:99%;
+
+    max-width:1900px;
+
+    min-width:1400px;
+
+    margin:5px auto;
+
+    background:#fff;
+
+    border-radius:4px;
+
+    overflow:hidden;
+
+    box-shadow:0 5px 18px rgba(0,0,0,.18);
+
+}
+
+/* ===========================
+   ENCABEZADO
+=========================== */
+
+.barraSuperior{
+
+    height:70px;
+
+    background:#6b2032;
+
+}
+
+.logos{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:30px 45px;
+
+    background:white;
+
+}
+
+.ladoDerecho{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+}
+
+.logoGob{
+
+    width:290px;
+
+}
+
+.logoEdu{
+
+    width:260px;
+
+}
+
+.logoColegio{
+
+    width:220px;
+
+}
+
+.logoSiiaa{
+
+    width:180px;
+
+}
+
+/* ===========================
+   FECHA
+=========================== */
+
+.fechaHora{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    background:#ffffff;
+
+    padding:18px 35px;
+
+    border-bottom:2px solid #d9d9d9;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+}
+
+.fecha{
+
+    display:flex;
+
+    gap:15px;
+
+    align-items:center;
+
+}
+
+.hora{
+
+    display:flex;
+
+    gap:15px;
+
+    align-items:center;
+
+}
+
+.etiqueta{
+
+    font-weight:bold;
+
+}
+
+/* ===========================
+   TITULO
+=========================== */
+
+.tituloPrincipal{
+
+    background:#00897b;
+
+    color:white;
+
+    text-align:center;
+
+    padding:12px;
+
+    font-size:38px;
+
+    font-weight:bold;
+
+}
+
+/* ===========================
+   BARRAS
+=========================== */
+
+.barraVerde{
+
+    background:#00897b;
+
+    color:white;
+
+    text-align:center;
+
+    padding:9px;
+
+    font-size:28px;
+
+    font-weight:bold;
+
+}
+
+.barraGris{
+
+    background:#8d8d8d;
+
+    color:white;
+
+    text-align:center;
+
+    padding:8px;
+
+    font-size:24px;
+
+    font-weight:bold;
+
+    margin-top:14px;
+
+}
+
+/* ===========================
+   TABLAS
+=========================== */
+
+.tablaCertificado{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+.tablaCertificado td{
+
+    border:1px solid #d8d8d8;
+
+    padding:18px;
+
+    font-size:22px;
+
+}
+
+.titulo{
+
+    width:330px;
+
+    background:#f7f7f7;
+
+    color:#00695c;
+
+    font-weight:bold;
+
+}
+
+/* ===========================
+   PIE
+=========================== */
+
+.pie{
+
+    text-align:center;
+
+    padding:20px;
+
+    color:#0066cc;
+
+    font-size:15px;
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:1000px){
+
+.certificado{
+
+    width:100%;
+
+}
+
+.logos{
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+.ladoDerecho{
+
+    flex-direction:column;
+
+}
+
+.fechaHora{
+
+    flex-direction:column;
+
+    gap:10px;
+
+}
+
+.logoGob,
+.logoEdu,
+.logoColegio,
+.logoSiiaa{
+
+    width:180px;
+
+}
+
+.tituloPrincipal{
+
+    font-size:18px;
+
+}
+
+.tablaCertificado td{
+
+    font-size:14px;
+
+    padding:8px;
+
+}
+
+}
